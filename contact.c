@@ -20,7 +20,7 @@ void listContacts(AddressBook *addressBook, int sortCriteria)
     
         for(int i = 0;i < addressBook->contactCount;i++)
         {
-            int j;
+            
             for(int j = i+1;j<addressBook->contactCount;j++)
             {   
                 //if greater than 0 first contact swap to next
@@ -48,7 +48,7 @@ void listContacts(AddressBook *addressBook, int sortCriteria)
     
         for(int i = 0;i < addressBook->contactCount;i++)
         {
-            int j;
+            
             for(int j = i+1;j<addressBook->contactCount;j++)
             {
                 //if greater than 0 first contact swap to next
@@ -75,7 +75,7 @@ void listContacts(AddressBook *addressBook, int sortCriteria)
     
         for(int i = 0;i < addressBook->contactCount;i++)
         {
-            int j;
+            
             for(int j = i+1;j<addressBook->contactCount;j++)
             {
                 //if greater than 0 first contact swap to next
@@ -115,7 +115,7 @@ void saveAndExit(AddressBook *addressBook) {
 void createContact(AddressBook *addressBook)
 {
 
-   unsigned char str[100];
+   char str[100];
    getchar(); //to remove the new line leftover in the input buffer
 
    //read name from user
