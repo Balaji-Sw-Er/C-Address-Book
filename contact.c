@@ -10,8 +10,13 @@
 void listContacts(AddressBook *addressBook, int sortCriteria) 
 {
     // Sort contacts based on the chosen criteria
-    Contact temp; //Temporary structure variable
-    printf("Index\tName\t\tphone\t\temail\n"); 
+    	Contact temp; //Temporary structure variable
+	printf("\n==========================================================================\n");
+	printf("                     ADDRESS BOOK - CONTACT DIRECTORY\n");
+	printf("==========================================================================\n");
+	printf("%-6s %-22s %-15s %-28s\n", "Index", "Name", "Phone", "Email");
+	printf("--------------------------------------------------------------------------\n");
+ 
 
     //List the contacts by name if user enters 1
     if(sortCriteria == 1)
@@ -20,7 +25,6 @@ void listContacts(AddressBook *addressBook, int sortCriteria)
     
         for(int i = 0;i < addressBook->contactCount;i++)
         {
-            
             for(int j = i+1;j<addressBook->contactCount;j++)
             {   
                 //if greater than 0 first contact swap to next
@@ -37,18 +41,16 @@ void listContacts(AddressBook *addressBook, int sortCriteria)
         //Prints the sorted contacts by name
         for(int i = 0;i < addressBook->contactCount;i++)
         {
-            printf("%d\t%s\t%s\t%s\n",i,addressBook->contacts[i].name,addressBook->contacts[i].phone,addressBook->contacts[i].email);
+          printf("%-6d %-22s %-15s %-30s\n",i,addressBook->contacts[i].name,addressBook->contacts[i].phone,addressBook->contacts[i].email); 
         }
-    }
+   }
 
     //List the contacts by Phone number if user enters 2
     if(sortCriteria == 2)
     {
-
     
         for(int i = 0;i < addressBook->contactCount;i++)
         {
-            
             for(int j = i+1;j<addressBook->contactCount;j++)
             {
                 //if greater than 0 first contact swap to next
@@ -62,9 +64,9 @@ void listContacts(AddressBook *addressBook, int sortCriteria)
             }
         }
         //Prints the sorted contacts by phone number
-        for(int i = 0;i < addressBook->contactCount;i++)
+       for(int i = 0;i < addressBook->contactCount;i++)
         {
-            printf("%d\t%s\t%s\t%s\n",i,addressBook->contacts[i].name,addressBook->contacts[i].phone,addressBook->contacts[i].email);
+          printf("%-6d %-22s %-15s %-30s\n",i,addressBook->contacts[i].name,addressBook->contacts[i].phone,addressBook->contacts[i].email);
         }
     }
 
@@ -75,7 +77,7 @@ void listContacts(AddressBook *addressBook, int sortCriteria)
     
         for(int i = 0;i < addressBook->contactCount;i++)
         {
-            
+
             for(int j = i+1;j<addressBook->contactCount;j++)
             {
                 //if greater than 0 first contact swap to next
@@ -91,9 +93,11 @@ void listContacts(AddressBook *addressBook, int sortCriteria)
         //Prints the sorted contacts by email id
         for(int i = 0;i < addressBook->contactCount;i++)
         {
-            printf("%d\t%s\t%s\t%s\n",i,addressBook->contacts[i].name,addressBook->contacts[i].phone,addressBook->contacts[i].email);
+          printf("%-6d %-22s %-15s %-30s\n",i,addressBook->contacts[i].name,addressBook->contacts[i].phone,addressBook->contacts[i].email);
         }
     }
+  printf("==========================================================================\n");
+  printf("Total Contacts: %d\n", addressBook->contactCount);
     
 }
 
