@@ -51,14 +51,7 @@ C-Address-Book/
 
 ## ⚙️ Compilation and Execution
 
-Using GCC:
-
-```bash
-gcc *.c -o address_book
-./address_book
-```
-
-If your project uses a Makefile:
+Using makefile:
 
 ```bash
 make
